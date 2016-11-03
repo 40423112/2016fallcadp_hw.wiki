@@ -8,3 +8,4 @@ Welcome to the 2016fallcadp_hw wiki
 ###執行 git submodule init,利用 git submodule update 
 ###git pull origin gh-pages --recurse-submodules
 ###使用 git submodule foreach "(git checkout gh-pages; git pull)&"
+###git submodule update --init --recursive 
