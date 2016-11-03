@@ -1,7 +1,7 @@
 Welcome to the 2016fallcadp_hw wiki
 
-
-[個人作業網誌](https://40423112.github.io/2016fallcadp_hw/)
+###個人BLOG
+<p>[個人作業網誌](https://40423112.github.io/2016fallcadp_hw/)<p>
 
 ###設定PROXY 
 <p>git config --global https.proxy http://proxy.mde.tw:3128<p>
