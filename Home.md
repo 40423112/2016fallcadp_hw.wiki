@@ -7,12 +7,12 @@ Welcome to the 40423112's 2016fallcadp_hw wiki
 ###9/22筆記 
 <p>1.創2016fallcadp_hw <p>
 <p>將README打勾 <p>
-<p>格式:python 加密:agpl <p>
-<p>新增gh-pages分支 <p>
-<p>進入setting 點branches <p>
-<p>將master變更為gh-pages <p>      
-<p>update <p>
-<p>2.git clone 2016fallcadp_hw <p>
+<p>格式:python 加密:agpl<p>
+<p>新增gh-pages分支<p>
+<p>進入setting 點branches<p>
+<p>將master變更為gh-pages<p>      
+<p>update<p>
+<p>2.git clone 2016fallcadp_hw<p>
 <p>cd 2016fallcadp_hw <p>
 <p>git branch <p>
 <p>git checkout gh-pages<p>
